@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Company Website with AI Assistant</title>
+<style>
+  :root {
+    --brand: #4f46e5;
+    --brand-dark: #4338ca;
+    --bg: #f8fafc;
+    --text: #0f172a;
+    --muted: #64748b;
+    --bot-bubble: #eef2ff;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+  }
+
+  /* ---------- Demo website content ---------- */
+  .hero { max-width: 760px; margin: 0 auto; padding: 90px 24px; text-align: center; }
+  .hero h1 { font-size: 2.4rem; margin-bottom: 12px; }
+  .hero p { color: var(--muted); font-size: 1.1rem; line-height: 1.6; }
+
+  /* ---------- Chat launcher button ---------- */
+  #chat-toggle {
+    position: fixed; right: 24px; bottom: 24px;
+    width: 60px; height: 60px; border-radius: 50%;
+    border: none; cursor: pointer; font-size: 26px; color: #fff;
+    background: var(--brand);
+    box-shadow: 0 6px 20px rgba(79, 70, 229, 0.4);
+    transition: transform 0.15s ease;
+  }
+  #chat-toggle:hover { transform: scale(1.07); background: var(--brand-dark); }
+
+  /* ---------- Chat window ---------- */
+  #chat-window {
+    position: fixed; right: 24px; bottom: 96px;
+    width: 380px; max-width: calc(100vw - 32px);
+    height: 560px; max-height: calc(100vh - 120px);
+    display: none; flex-direction: column;
+    background: #fff; border-radius: 16px; overflow: hidden;
+    box-shadow: 0 12px 40px rgba(15, 23, 42, 0.22);
+  }
+  #chat-window.open { display: flex; }
+
+  .chat-header {
+    background: var(--brand); color: #fff; padding: 16px 18px;
+    display: flex; justify-content: space-between; align-items: center;
+  }
+  .chat-header .title { font-weight: 600; }
+  .chat-header .status { font-size: 12px; opacity: 0.85; }
+  .chat-header button {
+    background: none; border: none; color: #fff; font-size: 20px; cursor: pointer;
+  }
+
+  #messages {
+    flex: 1; overflow-y: auto; padding: 16px;
+    display: flex; flex-direction: column; gap: 10px;
+    background: #fff;
+  }
+  .msg {
+    max-width: 85%; padding: 10px 14px; border-radius: 14px;
+    font-size: 14.5px; line-height: 1.5; word-wrap: break-word;
+  }
+  .msg.bot { background: var(--bot-bubble); align-self: flex-start; border-bottom-left-radius: 4px; }
+  .msg.user { background: var(--brand); color: #fff; align-self: flex-end; border-bottom-right-radius: 4px; }
+  .msg.error { background: #fef2f2; color: #b91c1c; align-self: flex-start; }
+  .sources { margin-top: 6px; font-size: 11.5px; color: var(--muted); }
+
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; padding: 0 16px 8px; }
+  .chip {
+    border: 1px solid #c7d2fe; background: #fff; color: var(--brand);
+    padding: 6px 12px; border-radius: 999px; font-size: 13px; cursor: pointer;
+  }
+  .chip:hover { background: var(--bot-bubble); }
+
+  /* typing indicator */
+  .typing { display: flex; gap: 4px; padding: 14px; }
+  .typing span {
+    width: 7px; height: 7px; border-radius: 50%; background: #94a3b8;
+    animation: bounce 1.2s infinite ease-in-out;
+  }
+  .typing span:nth-child(2) { animation-delay: 0.15s; }
+  .typing span:nth-child(3) { animation-delay: 0.3s; }
+  @keyframes bounce {
+    0%, 60%, 100% { transform: translateY(0); opacity: 0.5; }
+    30% { transform: translateY(-5px); opacity: 1; }
+  }
+
+  .chat-input {
+    display: flex; gap: 8px; padding: 12px; border-top: 1px solid #e2e8f0;
+  }
+  .chat-input input {
+    flex: 1; padding: 10px 14px; font-size: 14.5px;
+    border: 1px solid #cbd5e1; border-radius: 999px; outline: none;
+  }
+  .chat-input input:focus { border-color: var(--brand); }
+  .chat-input button {
+    background: var(--brand); color: #fff; border: none;
+    padding: 0 18px; border-radius: 999px; cursor: pointer; font-weight: 600;
+  }
+  .chat-input button:disabled { opacity: 0.5; cursor: not-allowed; }
+</style>
+</head>
+<body>
+
+<!-- Demo page content (replace with the real website later) -->
+<section class="hero">
+  <h1>Welcome to Our Company</h1>
+  <p>Web development, mobile apps, and more. Click the chat bubble in the
+     bottom-right corner to ask about our services and pricing.</p>
+</section>
+
+<!-- Chat widget -->
+<button id="chat-toggle" aria-label="Open chat">💬</button>
+
+<div id="chat-window">
+  <div class="chat-header">
+    <div>
+      <div class="title" id="bot-title">Company Assistant</div>
+      <div class="status">Ask about services and pricing</div>
+    </div>
+    <button id="chat-close" aria-label="Close chat">✕</button>
+  </div>
+
+  <div id="messages"></div>
+
+  <div class="chips" id="chips">
+    <button class="chip">What services do you offer?</button>
+    <button class="chip">How much does a website cost?</button>
+    <button class="chip">Mobile app pricing?</button>
+  </div>
+
+  <div class="chat-input">
+    <input id="user-input" type="text" placeholder="Type your question..." autocomplete="off">
+    <button id="send-btn">Send</button>
+  </div>
+</div>
+
+<script>
+  // ====== CONFIG ======
+  const COMPANY_NAME = "Our Company";   // change this
+  const API_URL = "/chat";              // same server, so a relative path works
+  // ====================
+
+  const toggleBtn = document.getElementById("chat-toggle");
+  const closeBtn = document.getElementById("chat-close");
+  const chatWindow = document.getElementById("chat-window");
+  const messagesEl = document.getElementById("messages");
+  const inputEl = document.getElementById("user-input");
+  const sendBtn = document.getElementById("send-btn");
+  const chipsEl = document.getElementById("chips");
+
+  document.getElementById("bot-title").textContent = COMPANY_NAME + " Assistant";
+
+  let history = [];       // [{role: "user"|"assistant", content: "..."}]
+  let busy = false;
+
+  // Escape HTML first (prevents injection), then allow **bold** and line breaks
+  function formatText(text) {
+    const escaped = text
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;");
+    return escaped
+      .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
+      .replace(/\n/g, "<br>");
+  }
+
+  function addMessage(text, type, sources) {
+    const div = document.createElement("div");
+    div.className = "msg " + type;
+    div.innerHTML = formatText(text);
+
+    if (sources && sources.length) {
+      const s = document.createElement("div");
+      s.className = "sources";
+      s.textContent = "Sources: " + sources.join(", ");
+      div.appendChild(s);
+    }
+    messagesEl.appendChild(div);
+    messagesEl.scrollTop = messagesEl.scrollHeight;
+    return div;
+  }
+
+  function showTyping() {
+    const div = document.createElement("div");
+    div.className = "msg bot typing";
+    div.innerHTML = "<span></span><span></span><span></span>";
+    messagesEl.appendChild(div);
+    messagesEl.scrollTop = messagesEl.scrollHeight;
+    return div;
+  }
+
+  async function sendMessage(text) {
+    text = text.trim();
+    if (!text || busy) return;
+
+    busy = true;
+    sendBtn.disabled = true;
+    chipsEl.style.display = "none";
+
+    addMessage(text, "user");
+    inputEl.value = "";
+    const typing = showTyping();
+
+    try {
+      const res = await fetch(API_URL, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ question: text, history: history.slice(-6) }),
+      });
+
+      typing.remove();
+
+      if (!res.ok) {
+        const err = await res.json().catch(() => ({}));
+        console.error("Server error:", err);
+        addMessage("Sorry, something went wrong. Please try again in a moment.", "error");
+      } else {
+        const data = await res.json();
+        addMessage(data.answer, "bot", data.sources);
+        history.push({ role: "user", content: text });
+        history.push({ role: "assistant", content: data.answer });
+      }
+    } catch (e) {
+      typing.remove();
+      console.error(e);
+      addMessage("Cannot reach the server. Please check your connection.", "error");
+    }
+
+    busy = false;
+    sendBtn.disabled = false;
+    inputEl.focus();
+  }
+
+  // Events
+  toggleBtn.onclick = () => {
+    chatWindow.classList.toggle("open");
+    if (chatWindow.classList.contains("open")) inputEl.focus();
+  };
+  closeBtn.onclick = () => chatWindow.classList.remove("open");
+  sendBtn.onclick = () => sendMessage(inputEl.value);
+  inputEl.addEventListener("keydown", (e) => {
+    if (e.key === "Enter") sendMessage(inputEl.value);
+  });
+  chipsEl.querySelectorAll(".chip").forEach((chip) => {
+    chip.onclick = () => sendMessage(chip.textContent);
+  });
+
+  // Greeting
+  addMessage(
+    "Hi! 👋 I'm the " + COMPANY_NAME + " assistant. Ask me about our services, " +
+    "pricing, or how we work.",
+    "bot"
+  );
+</script>
+</body>
+</html>

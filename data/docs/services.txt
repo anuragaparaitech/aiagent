@@ -1,0 +1,6 @@
+Web Development
+We build business websites, e-commerce stores, and custom web apps.
+Typical delivery time is 3 to 8 weeks depending on scope.
+
+Mobile App Development
+We build Android and iOS apps using Flutter and React Native.

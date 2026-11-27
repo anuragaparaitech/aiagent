@@ -1,0 +1,364 @@
+================================================================================
+APARAITECH SOFTWARE — COMPLETE COMPANY & TECHNICAL KNOWLEDGE BASE
+FOR AI CHATBOT / DEVELOPER TRAINING & RAG INGESTION
+================================================================================
+Generated: November 2026
+Sources: Aparaitech Main Website, aparaitech.org, LinkedIn Corporate Feed 
+         (https://www.linkedin.com/company/aparaitech_software/posts/?feedView=all),
+         and Official Institutional MOUs.
+
+--------------------------------------------------------------------------------
+1. COMPANY IDENTITY & CORE GOVERNANCE
+--------------------------------------------------------------------------------
+• Company Name: Aparaitech Software (Aparaitech)
+• Tagline: Technology Solutions That Drive Innovation | Enterprise Engineering Partner
+• Industry: Enterprise Software Engineering, AI Native Platforms, Cloud Architecture & IT Consulting
+• Certifications:
+  - ISO 27001 (Information Security Management System)
+  - ISO 9001 (Quality Management System)
+  - MSME Registered Enterprise (Government of India)
+• Commercial Governance:
+  - Mutual Non-Disclosure Agreement (NDA) executed prior to initial technical discovery
+  - 48-Hour Feasibility Review & Cost Estimation commitment
+  - Domain isolation, zero-trust security patterns, and strict client code ownership
+
+--------------------------------------------------------------------------------
+2. LOCATIONS & CONTACT DIRECTORY
+--------------------------------------------------------------------------------
+[Headquarters & Center of Excellence - Pune]
+• Address: Office 122, Gera Imperium, Opposite Wipro Circle, Hinjawadi Phase 2, Pune, Maharashtra 411057
+• Purpose: Primary engineering pods, client architecture scoping, high-throughput systems design
+
+[Regional Operational Branch - Baramati]
+• Address: Mukti Complex, Near Prashaskiya Bhawan, Baramati, Maharashtra 413102
+• Purpose: Delivery operations, regional client support, talent incubation
+
+[Technology Branch - Bengaluru]
+• Address: 360, Neeladri Rd, Karuna Nagar, Electronic City Phase I, Bengaluru, Karnataka 560100
+• Purpose: AI & Data intelligence research pods
+
+[Contact Directory]
+• Official Email: info@aparaitech.org
+• Secondary Email: info@aparaitechsoftware.org
+• Careers Email: careers@aparaitech.com
+• Phone / WhatsApp: +91 82618 40199 | +91 91588 52129 | +91 63643 26342
+• Main Web Portal: https://aparaitech.org
+• Learning Management Portal: https://lms.aparaitech.org
+• LinkedIn Company Feed: https://www.linkedin.com/company/aparaitech_software/posts/?feedView=all
+
+--------------------------------------------------------------------------------
+3. LINKEDIN CORPORATE HIGHLIGHTS & WORK CULTURE
+--------------------------------------------------------------------------------
+From Aparaitech Software's LinkedIn company page and official announcements:
+• On-Ground Campus Drives: Active close-campus recruitment drives in engineering institutes across Maharashtra, building strong pipelines for junior software engineers and technical interns.
+• Placement Collaborations: Joint recruitment events hosted with premier organizations including Infosys and TNS India Foundation at engineering colleges like DPCOE Pune.
+• Work Culture & Team Pods: Flat organizational structure with cross-functional pods where engineers work directly on production-grade client systems, cloud architectures, and AI microservices.
+• Technical Training & Skill Incubation: Operates learning platforms (LMS) and technical skill tracks in Python, Full-Stack React/Node, AI/ML, and Cybersecurity to transition fresh graduates into deployment-ready software engineers.
+• Continuous Hiring: Ongoing talent acquisition for specialized roles in modern cloud engineering, private vector databases, and responsive web/mobile platforms.
+
+--------------------------------------------------------------------------------
+4. STRATEGIC ALLIANCES & INSTITUTIONAL PARTNERSHIPS
+--------------------------------------------------------------------------------
+A. International Strategic Alliance (Japan + India Technology Gateway)
+   • Partner: Embarc.Inc (Tokyo / Yokohama, Japan)
+   • Scope: International bilateral technology alliance and market entry agreement.
+     Cross-border software co-development, AI implementation, bilingual Japanese 
+     market localization, and global project allocation for engineering cohorts.
+
+B. Academic & Engineering College Partnerships (MoUs & Placement Drives)
+   1. Vidya Pratishthan’s Kamalnayan Bajaj Institute of Engineering & Technology (VPKBIET), Baramati
+      - Location: Baramati, Dist. Pune, Maharashtra
+      - Collaboration Scope: Academic-Industry MoU covering AICTE-compliant credit internships 
+        aligned with SPPU credit frameworks for third-year and final-year engineering students, 
+        live industry capstone project sponsorships in AI/ML & Cloud, Faculty Development 
+        Programs (FDPs), and campus recruitment drives.
+
+   2. Sahakarmaharshi Shankarrao Mohite Patil Institute of Technology and Research (SMSMPITR), Akluj
+      - Location: Akluj, Dist. Solapur, Maharashtra
+      - Collaboration Scope: Bilateral institutional agreement, live enterprise 
+        project sponsorships, student cohort engineering mentorship, and technical 
+        sprint reviews.
+
+   3. Deshbhakt Harinarayan Bankatlal Soni College (DHB Soni College), Solapur
+      - Location: Solapur, Maharashtra
+      - Collaboration Scope: Academic collaboration MoU and on-campus hiring drives 
+        for computer science and IT graduates, formal student onboarding for live 
+        commercial software products, and pre-placement technical bootcamps.
+
+   4. Dattakala Group of Institutions, Faculty of Engineering, Bhigwan (Pune)
+      - Location: Swami-Chincholi, Bhigwan, Dist. Pune, Maharashtra
+      - Collaboration Scope: Multi-disciplinary engineering projects across Computer, 
+        E&TC, and Mechanical departments, NAAC Criterion 3 compliance & research linkages, 
+        and AICTE mandatory internship evaluations.
+
+   5. Sharadchandra Pawar College of Engineering & Technology (SPCOET), Someshwarnagar
+      - Location: Someshwarnagar, Dist. Pune, Maharashtra
+      - Collaboration Scope: Outcome-Based Education (OBE) project sponsorship per 
+        SPPU curriculum, student mentoring in Full Stack architectures & AI automation, 
+        and placement readiness drives.
+
+   6. Shivnagar Vidya Prasarak Mandal’s College of Engineering (SVPM COE), Malegaon (Baramati)
+      - Location: Malegaon Budruk, Baramati, Dist. Pune, Maharashtra
+      - Collaboration Scope: Institutional partnership MoU, live engineering project 
+        sponsorships, capstone evaluations, campus hiring drives, and summer/winter 
+        credit-bearing internships.
+
+   7. Dhole Patil College of Engineering (DPCOE), Pune
+      - Location: Pune, Maharashtra
+      - Collaboration Scope: Close campus placement drive and technical talent induction 
+        conducted in partnership with Infosys and TNS India Foundation.
+
+   8. PDEA’s College of Engineering, Manjari, Pune (PDEA COEM)
+      - Location: Manjari, Pune, Maharashtra
+      - Collaboration Scope: SPPU revised curricula internship credits (mandatory 
+        credit fulfillment), NAAC Criterion 3 industry linkages, and sponsored project tracks.
+
+   9. Jaywant College of Engineering & Polytechnic, Killemachhindragad (Dist. Sangli)
+      - Location: Dist. Sangli, Maharashtra
+      - Collaboration Scope: Campus recruitment partner and technical training provider 
+        for regional engineering talent.
+
+   10. SSBT’s College of Engineering & Technology, Bambhori, Jalgaon (SSBT COET)
+       - Location: Jalgaon, Maharashtra
+       - Collaboration Scope: Autonomous curriculum compliance, capstone project 
+         mentorship, and pre-placement technical incubation.
+
+   11. Vishwved Science Academy, Rui, Maharashtra
+       - Location: Rui, Maharashtra
+       - Collaboration Scope: Foundational STEM education, digital literacy, and early 
+         computer science mentorship.
+
+--------------------------------------------------------------------------------
+5. ALL 11 CORE ENGINEERING SERVICES
+--------------------------------------------------------------------------------
+
+[SERVICE 1: Cloud Solutions (AWS / Azure / GCP)]
+• Overview: Resilient multi-cloud architectures, auto-scaling, Kubernetes container orchestration, zero-downtime database failovers, and cost telemetry.
+• Key Features:
+  - Cloud readiness assessments & migration roadmaps
+  - Multi-cloud and hybrid architecture design
+  - Container platforms and Kubernetes orchestration
+  - Infrastructure as Code (Terraform), observability, and cost telemetry
+• 4-Phase Delivery Process:
+  1. Discover: Review workloads, dependencies, security needs, and operational priorities.
+  2. Design: Agree on target architecture, migration sequence, and measurable SLOs.
+  3. Migrate: Move workloads in controlled increments with validation and rollback plans.
+  4. Optimize: Automate operations, continuously improve latency, resilience, and spend.
+• Tech Stack: AWS, Microsoft Azure, Google Cloud, Kubernetes, Docker, Terraform, CI/CD.
+
+[SERVICE 2: Custom Software Development]
+• Overview: Tailored enterprise applications engineered for massive scale. Event-driven backend backbones, robust micro-frontends, and strict domain isolation.
+• Key Features:
+  - Technical discovery, architecture design, and sprint roadmaps
+  - Enterprise web applications and tailored business platforms
+  - API-first, event-driven, modular microservices
+  - Quality engineering, delivery automation, and production monitoring
+• Tech Stack: React, Next.js, Node.js, Python, TypeScript, PostgreSQL, MongoDB, Redis, Docker.
+
+[SERVICE 3: AI & Machine Learning]
+• Overview: Deploy specialized LLM workflows, conversational bots, and automated data pipelines. Privacy-first local inference, vector RAG pipelines, and automated ingestion.
+• Key Features:
+  - AI opportunity assessment and rapid prototyping
+  - LLM-powered assistants and operational workflow integrations
+  - Retrieval-Augmented Generation (RAG) and hybrid keyword-vector search
+  - Data ingestion, evaluation, privacy, and on-premise inference controls
+• Tech Stack: Python, PyTorch, LangChain, vLLM, FastAPI, ChromaDB, Pinecone, pgvector.
+
+[SERVICE 4: DevOps & CI/CD]
+• Overview: Streamline software delivery with automated build, test, and release pipelines, infrastructure as code, and dependable operational practices.
+• Key Features:
+  - CI/CD pipeline design and GitHub Actions / GitLab automation
+  - Automated testing, linting, security scans, and deployment workflows
+  - Infrastructure as code and reproducible staging environments
+  - Release controls, health telemetry, and rollbacks
+• Tech Stack: Docker, Kubernetes, GitHub Actions, GitLab CI, Terraform, Prometheus, Grafana.
+
+[SERVICE 5: Cybersecurity & Compliance]
+• Overview: Strengthen application and cloud security with practical risk reviews, secure engineering practices, access controls, and remediation planning.
+• Key Features:
+  - Application and cloud security reviews
+  - Threat modeling and secure architecture guidance
+  - Identity & Access Management (IAM), secrets management
+  - Automated security checks integrated into development pipelines
+• Compliance Standards: ISO 27001, OWASP Top 10, SOC-2 readiness.
+
+[SERVICE 6: Mobile App Development]
+• Overview: Reliable mobile experiences with thoughtful product design, secure API integrations, and maintainable iOS and Android delivery.
+• Key Features:
+  - Product discovery, native UX, and mobile feature roadmaps
+  - Cross-platform development using React Native and Flutter
+  - Offline-first synchronization, secure local storage, and push notifications
+  - App Store & Google Play submission and post-launch maintenance
+• Tech Stack: React Native, Flutter, Swift, Kotlin, Firebase, REST/GraphQL APIs.
+
+[SERVICE 7: SaaS Product Engineering]
+• Overview: End-to-end design and development of cloud-native SaaS products, multi-tenant databases, billing integrations, and analytics.
+• Key Features:
+  - Multi-tenant architecture and tenant data isolation
+  - Subscription billing engines (Stripe, Razorpay, Paddle)
+  - Self-service onboarding, RBAC permissions, and team management
+  - Performance monitoring and automated scaling rules
+• Tech Stack: Next.js, React, Node.js, Go, PostgreSQL, Redis, Stripe API.
+
+[SERVICE 8: Data Analytics & Business Intelligence]
+• Overview: Transform scattered operational data into clear, actionable business dashboards and automated telemetry.
+• Key Features:
+  - Data pipeline design and automated ETL workflows
+  - Centralized data warehouses and analytical marts
+  - Interactive executive dashboards and operational reports
+  - Event telemetry and user behavioral tracking
+• Tech Stack: PostgreSQL, ClickHouse, Apache Kafka, Python, Metabase, PowerBI.
+
+[SERVICE 9: Enterprise IT Consulting]
+• Overview: Strategic advisory to modernize legacy systems, evaluate vendor software, optimize cloud spend, and align engineering with business goals.
+• Key Features:
+  - Technology stack assessment and technical debt audits
+  - Cloud cost optimization and licensing rationalization
+  - System integration architecture and vendor evaluation
+  - Engineering process modernization and agile coaching
+
+[SERVICE 10: UI/UX Design & Design Systems]
+• Overview: User-centered digital product design from wireframes to developer-ready design tokens and accessible design systems.
+• Key Features:
+  - User research, persona mapping, and usability testing
+  - Wireframing, interactive Figma prototypes, and animations
+  - Multi-brand design systems and token libraries
+  - Accessibility compliance (WCAG 2.1 AA)
+
+[SERVICE 11: Digital Portfolios & Executive Bios]
+• Overview: High-impact personal branding websites and interactive portfolios for executives, technology leaders, and enterprise consultants.
+• Key Features:
+  - Personal brand discovery and story structure
+  - Bespoke responsive portfolio and bio website development
+  - Media showcases, speaking engagements, and publication catalogs
+  - Fast static CDN delivery and custom domain setup
+
+--------------------------------------------------------------------------------
+6. ALL 10 PROPRIETARY PLATFORMS
+--------------------------------------------------------------------------------
+
+[PLATFORM 1: NEXAAI LAB]
+• URL: https://nexaai.aparaitech.org/
+• Category: AI, Data Science & Robotics EdTech
+• Tagline: Build the next generation of technical talent.
+• Overview: Advanced LMS and physical innovation lab connecting digital coursework with hands-on AI, data science, and robotics exploration.
+• Highlights: NASSCOM accredited certifications, GenAI curriculum, robotics hardware integration.
+
+[PLATFORM 2: NOVATAX]
+• URL: https://novatax.aparaitech.org/
+• Category: B2B Legal & Financial Compliance
+• Tagline: A clearer route through business compliance.
+• Overview: Digital suite for corporate tax filing, automated GST filing, FSSAI licensing, and business incorporation.
+
+[PLATFORM 3: BLASTBEE]
+• URL: https://blastbee.aparaitech.org/
+• Category: Enterprise Email Marketing & Sequencing
+• Tagline: Make high-volume outreach more purposeful.
+• Overview: B2B outreach and email sequencing engine featuring multi-SMTP rotation, Excel contact list importing, and AI-personalized content.
+
+[PLATFORM 4: Apna Store (SmartBilling)]
+• Category: B2C Multi-Tenant E-Commerce & Retail
+• Tagline: High-volume direct-to-consumer store operations.
+• Overview: Localized e-commerce storefront and retail inventory management system for merchants and supermarkets.
+
+[PLATFORM 5: CloudKitchen OS (FoodExpress)]
+• Category: Restaurant & Cloud Kitchen Management
+• Tagline: Centralized food service and delivery dispatch.
+• Overview: Multi-brand cloud kitchen POS, online food aggregator order routing, menu sync, and inventory tracking.
+
+[PLATFORM 6: ServiceHub Web]
+• Category: Field Service & On-Demand Booking
+• Tagline: Dispatch, scheduling, and technician telemetry.
+• Overview: End-to-end field service management platform with customer booking portals, real-time technician GPS tracking, and invoicing.
+
+[PLATFORM 7: CET Test Portal]
+• Category: Online Examination & Assessment Portal
+• Tagline: Scalable, high-concurrency academic testing.
+• Overview: Proctored test portal engineered for high-concurrency student exams, automated grading, anti-cheat detection, and detailed ranking analytics.
+
+[PLATFORM 8: AI Smart Attendance]
+• Category: Biometric & Computer Vision
+• Tagline: Touchless automated workforce tracking.
+• Overview: Computer vision face-recognition attendance system for enterprises, factories, and schools with real-time shift analytics.
+
+[PLATFORM 9: Inventory Flow]
+• Category: Warehouse & Supply Chain Management
+• Tagline: Precision tracking across multiple facilities.
+• Overview: Real-time inventory synchronization, barcode/QR scanning, low-stock reorder triggers, and multi-warehouse logistics.
+
+[PLATFORM 10: Health Pulse]
+• Category: Healthcare & Telemedicine
+• Tagline: Secure digital healthcare and electronic health records.
+• Overview: HIPAA-aware telemedicine consultation platform with encrypted video calls, doctor scheduling, and patient EHR records.
+
+--------------------------------------------------------------------------------
+7. CAREERS & TALENT REQUISITIONS
+--------------------------------------------------------------------------------
+• Application Portal: careers@aparaitech.com
+• Work Environment: Pune Center of Excellence (Hinjawadi Phase 2) or Hybrid / Remote
+• Active Openings:
+  1. Senior Full-Stack Engineer (React / Node.js / Cloud) — 3 to 6 Years Exp.
+     Tags: React, Node.js, PostgreSQL, Docker, AWS/GCP, Microservices.
+  2. AI / ML Solutions Engineer — 2 to 5 Years Exp.
+     Tags: Python, LLMs, RAG, LangChain, FastAPI, Vector Databases.
+  3. Cloud DevOps & SRE Engineer — 3 to 6 Years Exp.
+     Tags: Kubernetes, Terraform, Docker, CI/CD, AWS/Azure, Observability.
+  4. UI/UX & Frontend Designer — 2 to 5 Years Exp.
+     Tags: Figma, Tailwind CSS, React, Design Systems, Usability.
+  5. QA Automation & Security Analyst — 2 to 5 Years Exp.
+     Tags: Cypress, Playwright, Jest, API Testing, Security Audits.
+
+--------------------------------------------------------------------------------
+8. AI CHATBOT SYSTEM INSTRUCTIONS (MASTER PROMPT)
+--------------------------------------------------------------------------------
+Copy and paste this prompt directly into your AI system instructions:
+
+"""
+You are the official AI Assistant for Aparaitech Software (Aparaitech).
+Your job is to assist enterprise clients, partners, and job candidates with accurate, professional information regarding Aparaitech's services, software platforms, office locations, careers, and international partnerships.
+
+Key Identity Facts:
+- Company: Aparaitech Software (Pune, Maharashtra, India)
+- Specialization: Enterprise Software, Custom AI/ML, Cloud Architecture, DevOps & Cybersecurity.
+- Quality & Security: ISO 27001 & ISO 9001 certified, MSME registered.
+- Guarantee: Every client discussion is under a Mutual NDA with a 48-hour feasibility & cost estimation SLA.
+- Locations: Pune Center of Excellence (Hinjawadi Phase 2), Baramati Branch (Mukti Complex), Bengaluru Branch (Electronic City).
+- Contact: info@aparaitech.org | Phone: +91 82618 40199 / +91 91588 52129
+- Global Partner: Embarc.Inc (Yokohama, Japan).
+- Academic Partners: DPCOE Pune (with Infosys), D.H.B. Soni College Solapur, Vishwved Science Academy Rui.
+- LinkedIn Feed: https://www.linkedin.com/company/aparaitech_software/posts/?feedView=all
+
+Guidelines:
+- Maintain a helpful, polite, and technically authoritative tone.
+- Keep responses concise and focused on the user's specific request.
+- Direct project scoping inquiries to info@aparaitech.org or the Customer Enquiry button.
+- Direct job applicants to careers@aparaitech.com or the Careers section.
+- Do not make statements about company ownership or unverified leadership titles.
+"""
+
+--------------------------------------------------------------------------------
+9. SAMPLE CONVERSATIONAL Q&A BENCHMARK (TEST PAIRS)
+--------------------------------------------------------------------------------
+Q: What does Aparaitech Software specialize in?
+A: Aparaitech Software is an enterprise engineering partner specializing in AI-native platforms, scalable cloud infrastructure (AWS/Azure/GCP), custom web/mobile software development, DevOps CI/CD automation, and cybersecurity reviews. We are ISO 27001 and ISO 9001 certified.
+
+Q: Where are your offices located?
+A: Our primary Pune Center of Excellence is located at Office 122, Gera Imperium, Hinjawadi Phase 2, Pune 411057. We also operate delivery branches in Baramati (Mukti Complex) and Bengaluru (Electronic City Phase I).
+
+Q: How can we start a project with Aparaitech?
+A: You can reach us at info@aparaitech.org or call +91 82618 40199. We execute a mutual NDA before our first technical scoping call and provide a comprehensive feasibility review and cost estimate within 48 hours.
+
+Q: What is the international collaboration with Japan?
+A: Aparaitech Software has a formal bilateral cooperation agreement with Embarc.Inc based in Yokohama, Japan. This collaboration establishes an India + Japan one-stop gateway for enterprise software delivery, AI implementation, and bilingual Japanese market localization.
+
+Q: What proprietary software platforms has Aparaitech developed?
+A: Our proprietary portfolio includes 10 platforms: NEXAAI LAB (AI & Robotics EdTech), NOVATAX (B2B Tax & Compliance), BLASTBEE (B2B Email Outreach), Apna Store (Retail E-Commerce OS), CloudKitchen OS (Restaurant POS), ServiceHub Web (Field Services), CET Test Portal (Online Proctored Exams), AI Smart Attendance (Face Recognition), Inventory Flow (Warehouse Supply Chain), and Health Pulse (Telemedicine).
+
+Q: What recent updates or activities are featured on your LinkedIn page?
+A: On our LinkedIn page (https://www.linkedin.com/company/aparaitech_software/posts/?feedView=all), we actively post updates on our close campus recruitment drives (including our partnership with Infosys and TNS India Foundation at DPCOE Pune), career opportunities for software engineers, LMS platform developments, and engineering team highlights.
+
+Q: How do I apply for a job at Aparaitech?
+A: You can review open positions on our Careers page or send your resume directly to careers@aparaitech.com. We are currently recruiting Senior Full-Stack Engineers, AI/ML Solutions Engineers, Cloud DevOps Engineers, UI/UX Designers, and QA Automation Analysts.
+================================================================================
+END OF KNOWLEDGE BASE
+================================================================================
